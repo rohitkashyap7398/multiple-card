@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+
+main{
+
+    height: 100%;
+    width: 100%;
+    background-color: rgb(14, 77, 37);
+    padding: 20px;
+  
+    
+}
+
+.card{
+    /* height: 350px; */
+    width: 280px;
+    background-color: white;
+    text-align: center;
+    padding: 10px;
+   
+}
+
+.card img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.card h3{
+    font-size: 34px;
+    white-space: nowrap;
+
+}
+
+.card h4{
+    font-size: 20px;
+    margin-top: 20px;
+    color: rgb(22, 134, 165);
+
+}
+
